@@ -1,0 +1,1 @@
+export const roastPrompt = (content: string) => `Roast this resume brutally but humorously.\nThen rewrite it professionally beneath the roast.\n---\n${content}`;

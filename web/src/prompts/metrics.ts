@@ -1,0 +1,1 @@
+export const metricsPrompt = (content: string) => `Add strong, relevant metrics that enhance impact without fabricating unrealistic numbers.\n---\n${content}`;

@@ -1,0 +1,1 @@
+export const improvePrompt = (content: string) => `Rewrite the following resume content to be stronger, more quantified, and more action-driven.\nReturn ONLY the improved version.\nNo fluff.\n---\n${content}`;

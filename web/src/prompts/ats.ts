@@ -1,0 +1,1 @@
+export const atsPrompt = (content: string) => `Rewrite with ATS-friendly formatting and keywords while keeping professional tone and accuracy.\nReturn ONLY Markdown (no code fences) with consistent sections and '-' bullets. Prefer plain text, avoid tables and decorative symbols.\nIf sections are missing, add: ## Summary, ## Experience, ## Education, ## Skills.\n---\n${content}`;
